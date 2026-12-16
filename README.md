@@ -6,7 +6,7 @@ Doorbell Display reacts to the doorbell's button 1. This app presses that button
 
 It uses a **UniFi Protect Doorbell** device from [hubitat-unifi-protect](https://github.com/9r5n76yjmzs-design/hubitat-unifi-protect).
 
-> **Status:** 0.1.0, tested on a hub with a UVC G4 Doorbell Pro and Doorbell Display.
+> **Status:** 0.1.0, tested on a hub with a UniFi Protect doorbell and Doorbell Display 0.2.0.
 
 ## How it works
 
@@ -23,7 +23,7 @@ Details:
 ## Requirements
 
 - [Doorbell Display](https://github.com/9r5n76yjmzs-design/hubitat-doorbell-display), set up for the same doorbell. Without it the app still presses the button, but nothing shows the door.
-- [hubitat-unifi-protect](https://github.com/9r5n76yjmzs-design/hubitat-unifi-protect) controller 0.4.0 and Doorbell 0.2.0 or later, with **Real-time updates** on.
+- [hubitat-unifi-protect](https://github.com/9r5n76yjmzs-design/hubitat-unifi-protect) drivers: controller 0.4.0 and Doorbell driver 0.2.0 or later, with **Real-time updates** on.
 - Package detection switched on for the doorbell camera in Protect.
 
 ## Setup
