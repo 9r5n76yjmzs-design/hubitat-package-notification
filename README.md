@@ -6,7 +6,7 @@ Doorbell Display reacts to the doorbell's button 1. This app presses that button
 
 It uses a **UniFi Protect Doorbell** device from [hubitat-unifi-protect](https://github.com/9r5n76yjmzs-design/hubitat-unifi-protect).
 
-> **Status:** early development (0.1.0). Not yet tested on a hub.
+> **Status:** 0.1.0, tested on a hub with a UVC G4 Doorbell Pro and Doorbell Display.
 
 ## How it works
 
@@ -18,7 +18,7 @@ Details:
 - **Nothing happens at the door.** The press is made in Hubitat only: the doorbell doesn't chime and Protect records no ring.
 - **Every ring automation runs**, not only Doorbell Display. If an automation should react to real rings only, have it check that the button event is physical; presses from this app are digital.
 - **Push with button 2 on the Doorbell device** triggers the app too, so you can test it without a package.
-- **How often it fires is decided by the Doorbell device**, which reports each Protect package event once and has an optional ignore time for repeat detections.
+- **How often it fires is decided by the Doorbell device**, which reports each Protect package event once. Protect raises one event per package, so a package that stays at the door doesn't fire again.
 
 ## Requirements
 
