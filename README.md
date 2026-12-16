@@ -6,7 +6,7 @@ Doorbell Display reacts to the doorbell's button 1. This app presses that button
 
 It uses a **UniFi Protect Doorbell** device from [hubitat-unifi-protect](https://github.com/9r5n76yjmzs-design/hubitat-unifi-protect).
 
-> **Status:** 0.1.0, tested on a hub with a UniFi Protect doorbell and Doorbell Display 0.2.0.
+> **Status:** 0.1.0, tested on a hub with the UniFi Protect Hubitat doorbell driver and Doorbell Display 0.2.0.
 
 ## How it works
 
