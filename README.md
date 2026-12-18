@@ -6,7 +6,7 @@ Doorbell Display reacts to the doorbell's button 1. This app presses that button
 
 It uses a **UniFi Protect Doorbell** device from [hubitat-unifi-protect](https://github.com/9r5n76yjmzs-design/hubitat-unifi-protect).
 
-> **Status:** early development (0.1.0). Not yet tested on a hub.
+> **Status:** 0.1.0, tested on a hub with the UniFi Protect Hubitat doorbell driver and Doorbell Display 0.2.0.
 
 ## How it works
 
@@ -18,12 +18,12 @@ Details:
 - **Nothing happens at the door.** The press is made in Hubitat only: the doorbell doesn't chime and Protect records no ring.
 - **Every ring automation runs**, not only Doorbell Display. If an automation should react to real rings only, have it check that the button event is physical; presses from this app are digital.
 - **Push with button 2 on the Doorbell device** triggers the app too, so you can test it without a package.
-- **How often it fires is decided by the Doorbell device**, which reports each Protect package event once and has an optional ignore time for repeat detections.
+- **How often it fires is decided by the Doorbell device**, which reports each Protect package event once. Protect raises one event per package, so a package that stays at the door doesn't fire again.
 
 ## Requirements
 
 - [Doorbell Display](https://github.com/9r5n76yjmzs-design/hubitat-doorbell-display), set up for the same doorbell. Without it the app still presses the button, but nothing shows the door.
-- [hubitat-unifi-protect](https://github.com/9r5n76yjmzs-design/hubitat-unifi-protect) controller 0.4.0 and Doorbell 0.2.0 or later, with **Real-time updates** on.
+- [hubitat-unifi-protect](https://github.com/9r5n76yjmzs-design/hubitat-unifi-protect) drivers: controller 0.4.0 and Doorbell driver 0.2.0 or later, with **Real-time updates** on.
 - Package detection switched on for the doorbell camera in Protect.
 
 ## Setup
